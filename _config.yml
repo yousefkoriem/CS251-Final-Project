@@ -1,0 +1,4 @@
+title: CS251 Final Project — Table Tennis Physics Simulation
+exclude:
+  - CMakeLists.txt
+  - main.cpp
